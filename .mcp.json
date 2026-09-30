@@ -1,0 +1,8 @@
+{
+    "mcpServers": {
+        "openalex-api": {
+            "type": "http",
+            "url": "https://mcp.openalex.org/mcp"
+        }
+    }
+}

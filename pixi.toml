@@ -1,0 +1,15 @@
+[workspace]
+authors = ["Samuel Proulx <samuelproulx26@gmail.com>"]
+channels = ["conda-forge"]
+name = "legssmoker-ai"
+platforms = ["osx-64", "osx-arm64", "linux-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+ipykernel = ">=7.3.0,<8"
+python = "3.14.*"
+python-dotenv = ">=1.2.3,<2"
+langchain = ">=1.4.3,<2"
+fastmcp = ">=4.0.10,<5"
