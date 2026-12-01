@@ -1,0 +1,48 @@
+{
+  "level": "intermediate, ~6 years of training",
+  "objectives": [
+    "Race season opener (110 km criterium-style road race)",
+    "Improve climbing",
+    "Lose ~4 kg of body fat before race season"
+  ],
+  "numeric_objectives": [
+    "5 W/kg for 30 minutes at race weight",
+    "FTP +15% this season"
+  ],
+  "races": [
+    {
+      "date": "2027-03-02",
+      "name": "Season Opener",
+      "distance_km": 110,
+      "notes": "criterium-style road race",
+      "priority": 1
+    },
+    {
+      "date": "2027-03-20",
+      "name": "Stage crit",
+      "distance_km": 180,
+      "priority": 2
+    }
+  ],
+  "start_date": "2026-12-01",
+  "weight_kg": 76,
+  "target_weight_kg": 72,
+  "power_profile_w": {
+    "3s": 720,
+    "5s": 560,
+    "1min": 355,
+    "5min": 310,
+    "20min": 275,
+    "60min": 245,
+    "ftp": 270
+  },
+  "durability_profile_w": {
+    "10": { "5min": 306, "20min": 272 },
+    "20": { "5min": 300, "20min": 266 },
+    "30": { "5min": 291, "20min": 258 },
+    "40": { "5min": 279, "20min": 247 },
+    "50": { "5min": 266, "20min": 235 }
+  },
+  "weekly_hours": 8,
+  "self_reported": "Strong runner's background, weak at high cadence. Knees feel off on high-cadence efforts, so I avoid those. No gym access right now. Comfortable adding a short strength block if needed. Sleep is inconsistent (5-6 h)."
+}

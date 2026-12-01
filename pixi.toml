@@ -2,14 +2,26 @@
 authors = ["Samuel Proulx <samuelproulx26@gmail.com>"]
 channels = ["conda-forge"]
 name = "legssmoker-ai"
-platforms = ["osx-64", "osx-arm64", "linux-64"]
+platforms = ["linux-64"]                               # "osx-64", "osx-arm64"
 version = "0.1.0"
 
 [tasks]
+agent = "python main.py"
+objectives = "python objectives_cli.py"
 
 [dependencies]
+requests = ">=2.32,<3"
+beautifulsoup4 = ">=4.12,<5"
+trafilatura = ">=2.0,<3"
+ddgs = ">=9.0,<10"
 ipykernel = ">=7.3.0,<8"
 python = "3.14.*"
 python-dotenv = ">=1.2.3,<2"
 langchain = ">=1.4.3,<2"
-fastmcp = ">=4.0.10,<5"
+langchain-openai = ">=1.6.7,<2"
+llama-cpp-python = ">=0.3.35,<0.4"
+langchain-ollama = ">=1.1.0,<2"
+langchain-anthropic = ">=1.7.5,<2"
+langchain-mcp-adapters = ">=0.3.1,<0.4"
+langgraph = ">=1.2.12,<2"
+mcp = "<2"
